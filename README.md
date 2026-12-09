@@ -164,12 +164,10 @@ Project documentation is available inside the **docs** folder.
 
 # 👨‍💻 Author
 
-**Harshavardhan Rajendra Patil**
+**Aman Duggal**
 
-🎓 B.Tech in Data Science  
-Kolhapur Institute of Technology, Kolhapur
-
-GitHub: https://github.com/HarshPatil0804
+🎓 M.Sc. in Data Science  
+LJMU
 
 ---
 
